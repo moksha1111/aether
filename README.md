@@ -1,16 +1,29 @@
-# React + Vite
+# Aether — creative studio with shader-distorted 3D blob
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Creative-studio landing page with a shader-distorted 3D blob hero, custom cursor, and Lenis smooth scroll.
 
-Currently, two official plugins are available:
+**[Live demo →](https://aether-u93h.onrender.com)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![preview](docs/aether.gif)
 
-## React Compiler
+## What it does
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A studio site with a hero centered on a procedurally distorted 3D blob, project case studies, an "approach" section, and a contact CTA. Scroll is Lenis-smoothed; pointer movement drives a custom blend-mode cursor.
 
-## Expanding the ESLint configuration
+## Tech
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 18 · Vite · Tailwind CSS v3 · React Three Fiber · `@react-three/drei` · Lenis
+
+## Highlights
+
+- Custom GLSL displacement shader on the blob, animated by time + mouse
+- Lenis-driven smooth scroll synced with R3F's render loop
+- Mix-blend-mode custom cursor that grows over interactive elements
+- Hand-tuned palette and typography pairing for a calm, "design-studio" feel
+
+## Run locally
+
+```bash
+npm install
+npm run dev    # http://localhost:3536
+```
